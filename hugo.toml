@@ -1,0 +1,78 @@
+﻿baseURL = "https://Morta1dr.github.io/blog/"
+defaultContentLanguage = "zh"
+locale = "zh-CN"
+title = "储立仁的博客"
+theme = "PaperMod"
+
+enableRobotsTXT = true
+buildDrafts = false
+buildFuture = false
+buildExpired = false
+
+[pagination]
+  pagerSize = 5
+
+# 允许在 Markdown 里写 HTML（关于页面的头像用 <img> 控制尺寸）
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+
+# 首页输出 JSON 索引，供 PaperMod 的搜索功能使用
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[params]
+  env = "production"
+  title = "储立仁的博客"
+  description = "水利水电工程 · Linux 学习笔记与随笔"
+  keywords = ["Linux", "Hugo", "博客", "水利水电工程"]
+  author = "储立仁"
+  DateFormat = "2006-01-02"
+  defaultTheme = "auto"
+  disableThemeToggle = false
+  ShowReadingTime = true
+  ShowShareButtons = true
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+  ShowRssButtonInSectionTermList = true
+  ShowFullTextinRSS = false
+
+[params.homeInfoParams]
+  Title = "你好，我是储立仁 👋"
+  Content = """
+长安大学 水利与环境学院 · 水利水电工程专业
+
+这里记录《Linux基础及应用》课程的学习笔记，以及一些看番随笔。
+"""
+
+[[params.socialIcons]]
+  name = "github"
+  url = "https://github.com/Morta1dr"
+
+[[menu.main]]
+  name = "首页"
+  url = "/"
+  weight = 10
+[[menu.main]]
+  name = "关于"
+  url = "/about/"
+  weight = 20
+[[menu.main]]
+  name = "标签"
+  url = "/tags/"
+  weight = 30
+[[menu.main]]
+  name = "分类"
+  url = "/categories/"
+  weight = 40
+[[menu.main]]
+  name = "归档"
+  url = "/archives/"
+  weight = 50
+[[menu.main]]
+  name = "搜索"
+  url = "/search/"
+  weight = 60
+

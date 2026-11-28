@@ -1,0 +1,8 @@
+# Hugo 构建产物
+public/
+resources/_gen/
+.hugo_build.lock
+
+# 本地缓存
+.DS_Store
+Thumbs.db
