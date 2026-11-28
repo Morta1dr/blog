@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://Morta1dr.github.io/blog/sitemap.xml
