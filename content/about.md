@@ -20,7 +20,7 @@ ShowPostNavLinks: false
 | 班级 | 2024290603 |
 | 学号 | 2024900462 |
 
-<img src="/images/avatar.jpg" alt="储立仁的照片" width="240" style="border-radius:8px;" />
+<img src="../images/avatar.jpg" alt="储立仁的照片" width="240" style="border-radius:8px;" />
 
 ## 关于这个博客
 
@@ -36,4 +36,5 @@ ShowPostNavLinks: false
 
 - GitHub：[@Morta1dr](https://github.com/Morta1dr)
 - 邮箱：2024900462@chd.edu.cn
+
 
